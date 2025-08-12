@@ -1,0 +1,51 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+.wrapper {
+  width: 100%;
+  background-color: #ffffff;
+  overflow-x: hidden;
+
+}
+@font-face {
+  font-family: iranSansSemi;
+  src: url(../font/OpenSans-SemiBold.eot);
+  src: url(../font/OpenSans-SemiBold.ttf);
+  src: url(../font/OpenSans-SemiBold.woff);
+  src: url(../font/OpenSans-SemiBold.woff2);
+}
+@font-face {
+  font-family: iranawesome;
+  src: url(../font/FontAwesome5Free-Solid.eot);
+  src: url(../font/FontAwesome5Free-Solid.ttf);
+  src: url(../font/FontAwesome5Free-Solid.woff);
+  src: url(../font/FontAwesome5Free-Solid.woff2);
+}
+
+@keyframes animatemove {
+  from {
+    top: -100%;
+  }
+  to {
+    top: 0;
+  }
+}
+@keyframes animatetext {
+  from {
+    right: -100%;
+  }
+  to {
+    right: 28%;
+  }
+}
+@keyframes zoomin {
+  from {
+    transform: scale(0);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}

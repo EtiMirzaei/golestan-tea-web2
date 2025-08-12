@@ -1,0 +1,136 @@
+.container-footer {
+  width: 100%;
+  height: 500px;
+  background-color: #262626;
+  display: flex;
+  flex-flow: column nowrap;
+  justify-content: center;
+  align-items: center;
+
+  .grid-box {
+    width: 60%;
+    height: 100%;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: 1, 1fr;
+    align-content: center;
+    gap: 20px;
+  }
+  .grid2 {
+    display: flex;
+    flex-flow: column nowrap;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+
+    .image {
+      width: 100%;
+
+      img {
+        width: 100%;
+        object-fit: cover;
+      }
+    }
+    .border-text {
+        height: 60px;
+      border-bottom: 1px solid #ffffe3;
+      border-top: 1px solid #ffffe3;
+      display: flex;
+      flex-flow: row nowrap;
+      justify-content: center;
+      align-items: center;
+      margin-top: 20px;
+    }
+    h1 {
+      font-family: iranSansSemi;
+      font-size: 25px;
+      font-weight: lighter;
+
+      color: #ffffe3;
+      text-align: center;
+    }
+    ul {
+      width: 100%;
+      display: flex;
+      flex-flow: column nowrap;
+      justify-content: center;
+      align-items: start;
+      gap: 10px;
+      margin-top: 20px;
+
+      li {
+        list-style: none;
+        width: fit-content;
+        a {
+          text-decoration: none;
+          cursor: pointer;
+          span {
+            font-family: iranSansSemi;
+            font-size: 20px;
+            color: #989b8e;
+            &:hover{
+                color: white;
+            }
+          }
+        }
+      }
+    }
+  }
+.comeback{
+    all: unset;
+    width: 50px;
+    height: 50px;
+    border-radius: 2px;
+    background-color: #262626;
+    opacity: 0.4;
+    position: fixed;
+    bottom: 10%;
+    left: 5%;
+    padding-top: 10px;
+    box-sizing: border-box;
+    &:hover{
+        opacity: 1;
+        background-color: black;
+    }
+ 
+
+    a{
+      width: fit-content;
+        text-decoration: none;
+            display: flex;
+    flex-flow: row nowrap;
+    justify-content: center;
+    align-items: center;
+   
+
+        
+        svg{
+       width: 38px;
+       height: 38px;
+       fill: white;
+       
+      
+        }
+    }
+ 
+
+}
+}
+.last{
+    width: 100%;
+    height: 120px;
+    background-color: #262626;
+      display: flex;
+  flex-flow: column nowrap;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+
+  span{
+     font-family: iranSansSemi;
+            font-size: 17px;
+            color: #989b8e;
+  }
+
+
+}

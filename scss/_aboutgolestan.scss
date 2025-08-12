@@ -1,0 +1,45 @@
+.text-about-golestan {
+  width: 100%;
+  height: 650px;
+  display: flex;
+  flex-flow: column nowrap;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  box-sizing: border-box;
+  position: relative;
+
+  .text-about-box {
+    width: 50%;
+    height: 100%;
+    position: absolute;
+    animation-name: animatetext;
+    animation-duration: 1s;
+    animation-fill-mode: forwards;
+    animation-iteration-count: 1;
+
+    %btn {
+      padding-top: 20px;
+      box-sizing: border-box;
+      font-size: 16px;
+      color: #8F807A;
+      font-family: iransanse;
+      line-height: 36px;
+      font-weight: 100;
+      text-align: justify;
+
+      span {
+        color: red;
+      }
+    }
+    h1 {
+      padding-top: 30px;
+      box-sizing: border-box;
+      color: red;
+      font-size: 25px;
+    }
+    p {
+      @extend %btn;
+    }
+  }
+}

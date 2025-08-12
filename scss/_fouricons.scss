@@ -1,0 +1,48 @@
+.containet-fouricon {
+  width: 100%;
+  height: 300px;
+  background-color: #ffffff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 40px;
+
+  .parent {
+    width: 65%;
+    height: 100%;
+    display: flex;
+    flex-flow: row nowrap;
+    justify-content: space-between;
+    align-items: center;
+    transform: scale(0);
+    animation-name: zoomin;
+    animation-duration: 1.5s;
+    animation-iteration-count: 1;
+    animation-fill-mode: forwards;
+    animation-delay: 500ms;
+
+    .icon {
+      width: fit-content;
+      display: flex;
+      flex-flow: column nowrap;
+      justify-content: center;
+      align-items: center;
+      gap: 10px;
+
+      img {
+        width: 100%;
+        object-fit: cover;
+      }
+      h1 {
+        font-family: iransans;
+        font-size: 25px;
+        color: rgb(146, 146, 146);
+      }
+      .border {
+        width: 100%;
+        border: 1px solid #e1e1e1;
+      }
+    }
+  }
+}
+

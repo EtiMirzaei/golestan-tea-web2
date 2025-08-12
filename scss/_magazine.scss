@@ -1,0 +1,71 @@
+.text-magazine {
+  text-align: right;
+  font-size: 25px;
+  font-weight: bold;
+  margin: 30px;
+  color: red;
+}
+.container-magazine {
+  width: 100%;
+  height: 850px;
+  background-color: #cde4b0;
+  display: grid;
+  place-items: center;
+  //  display: flex;
+  //   flex-flow: row nowrap;
+  //   justify-content: center;
+  //   align-items: center;
+
+  .grid {
+    width: 75%;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: 1, 1fr;
+    align-content: center;
+    gap: 20px;
+
+    .box {
+      height: 600px;
+      display: flex;
+      flex-flow: column nowrap;
+      justify-content: start;
+      align-items: start;
+      background-color: white;
+
+      img {
+        width: 100%;
+        height: 50%;
+        object-fit: cover;
+        &:hover{
+            opacity: 0.8;
+        }
+      }
+      .text {
+        width: 100%;
+        height: 60%;
+        padding: 40px 20px 20px 20px;
+        box-sizing: border-box;
+        display: flex;
+        flex-flow: column nowrap;
+        justify-content: space-between;
+        align-items: start;
+
+        h1 {
+          font-family: iranSansSemi;
+          font-size: 18px;
+          color: red;
+        }
+        p {
+          font-family: iranSansSemi;
+          font-size: 15px;
+          color: gray;
+          text-align: justify;
+          line-height: 35px;
+        }
+        .btn-base {
+          width: 50%;
+        }
+      }
+    }
+  }
+}
